@@ -1,0 +1,11 @@
+date,action,tool,reason,result
+2026-11-23,"Ran analyze.py on the 20 selected subjects (AI-supported route; script written with Claude, run and read by me)",Python (analyze.py),Calculate per-trial metrics and paired statistics,"40 trials, 20 subjects, 201 repetitions found; outputs saved in 03_AI_supported"
+2026-11-23,Opened qa_summary.csv flag column and trial_metrics.csv (Claude read them through the connected folder; confirm yourself),Claude + Excel/VS Code,Check for trials to flag or exclude,No trials flagged; subject 28 Asym (51.7 degree difference) and subject 18 Asym (6 repetitions) marked to check on plots
+2026-11-23,"Found that convert_selected.py contained a copy of analyze.py, so no CSV files existed; replaced it with the correct conversion script",Claude + VS Code,Wrong file content pasted earlier,convert_selected.py corrected
+2026-11-23,"Ran convert_selected.py to convert the 40 selected IK files to CSV (time, knee_angle_r, knee_angle_l)",Python (convert_selected.py),Excel cannot open .mot files,40 CSV files in 02_manual_excel/csv_for_excel; csv_conversion_log.csv written
+2026-11-23,"Built Manual_Analysis.xlsx: first with 40 trial sheets, then rebuilt as 7 sheets with one Raw_Data sheet","Python (build_manual_workbook.py, written with Claude)",40 sheets were too many to work with,"7 sheets; Raw_Data has 34,766 time points; no results calculated by the script"
+,"Typed Master formulas (peak_r, peak_l, difference, absolute difference, symmetry, range of motion) and copied down to 40 rows",Excel,Manual route: calculate per-trial metrics myself,[TO DO]
+,"Compared Master values for subject 28 Asym, subject 4 Asym and subject 95 Asym with trial_metrics.csv",Excel + trial_metrics.csv,Check the manual route against the Python route,[TO DO] record any difference
+,Looked at the QA plots for subject 28 Asym and subject 18 Asym,qa_plots folder,Check the extreme difference and the 6th repetition,[TO DO] record decision
+,"Built the Paired sheet (natural vs asymmetric abs_diff and symmetry, one row per subject)",Excel,Prepare the paired comparison,[TO DO]
+,"Calculated paired statistics on the Stats sheet (mean difference, SD, standard error, 95% CI, t, p, Cohen's dz)",Excel,Answer RQ2,[TO DO]

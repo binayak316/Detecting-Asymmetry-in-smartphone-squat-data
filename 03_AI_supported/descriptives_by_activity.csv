@@ -1,0 +1,5 @@
+,peak_r,peak_r,peak_r,peak_r,peak_l,peak_l,peak_l,peak_l,abs_diff,abs_diff,abs_diff,abs_diff,symmetry_pct,symmetry_pct,symmetry_pct,symmetry_pct,rom_r,rom_r,rom_r,rom_r,rom_l,rom_l,rom_l,rom_l,n_reps_code,n_reps_code,n_reps_code,n_reps_code
+,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max
+activity,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Asym,103.53,18.43,65.26,136.42,94.57,21.39,35.52,124.22,9.15,11.46,0.26,51.74,90.96,12.83,40.71,99.74,102.71,18.38,65.01,136.18,93.83,21.4,35.27,123.89,5.05,0.22,5,6
+Natural,110.03,17.22,75.15,134.53,109.0,16.35,74.88,133.25,1.61,1.52,0.08,5.02,98.6,1.2,96.22,99.93,109.17,16.82,74.6,134.27,108.07,15.98,74.22,132.5,5.0,0.0,5,5
