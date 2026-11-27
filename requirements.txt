@@ -9,6 +9,8 @@ packaging==26.3
 pandas==2.3.3
 pillow==11.3.0
 pyparsing==3.3.3
+openpyxl==3.1.5
+scipy==1.13.1
 python-dateutil==3.0.0
 pytz==2026.6
 six==1.17.0
